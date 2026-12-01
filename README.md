@@ -62,6 +62,16 @@ EventEase/
 └── server.js
 ```
 
+## Live Demo
+
+EventEase is deployed and publicly accessible through Render:
+
+**Live Application:** https://eventease-s094.onrender.com
+
+You can open the application directly in your browser without cloning the repository or installing anything.
+
+**Note:** This is a demonstration deployment using Render's free tier and JSON-file storage. The service may take approximately a minute to wake after inactivity, and changes to application data may be lost after a restart, redeployment, or spin-down.
+
 ## Installation and Setup
 
 ### 1. Clone the repository
