@@ -15,6 +15,7 @@ const eventRoutes = require("./routes/eventRoutes");
 const rsvpRoutes = require("./routes/rsvpRoutes");
 
 const app = express();
+app.set("trust proxy", 1);
 const PORT = process.env.PORT || 3000;
 
 
@@ -30,7 +31,7 @@ app.use(session({
     cookie: {
         httpOnly: true,
         sameSite: "lax",
-        secure: false,
+        secure: process.env.NODE_ENV === "production",
         maxAge: 60 * 60 * 1000
     }
 }));
