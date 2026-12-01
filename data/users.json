@@ -1,0 +1,38 @@
+[
+  {
+    "id": "f93b6880-4026-43fc-9def-aef30ea07186",
+    "name": "Test Organizer",
+    "email": "testorganizer@example.com",
+    "password": "$2b$12$8tpULzIgvSRLqMZ6pM/sbObeAwaJojzpZjIDKTn/6C2J0ANxPNAnO"
+  },
+  {
+    "id": "46ff71ec-0c61-4bcf-9bd6-0d962e01c2ae",
+    "name": "Chrome Tester",
+    "email": "chrometester@example.com",
+    "password": "$2b$12$n.k6qdVXpBsTWSJkhkx70.zGVboT4MmSr5mQRcClitcWHVPX9spYe"
+  },
+  {
+    "id": "71945312-d196-4634-a2ff-fe39f5bde859",
+    "name": "Organization Tester",
+    "email": "tester@example.com",
+    "password": "$2b$12$jOas9qqnGQp17tG.DhNu0e1fdD5EZ8Q1FJLrkU/rxX6FJqc6vcp.W"
+  },
+  {
+    "id": "58e8ca07-ab7a-4f95-811a-93c64c53d52f",
+    "name": "belise",
+    "email": "test@example.com",
+    "password": "$2b$12$7tJ0XYLqKglOqTarS/d66ePW4jYI8n92ty6mrg8T.LZq/JsV91mU."
+  },
+  {
+    "id": "febd2dfa-614b-468c-922f-9a2b435444a4",
+    "name": "test3",
+    "email": "tester3@example.com",
+    "password": "$2b$12$JbWqVqN.un03nWCDe2BvtObyH/SqvnDeycWXLrCr81LNxAp4eSdPm"
+  },
+  {
+    "id": "5b1ef087-514b-47b4-9ec0-0531a8d41411",
+    "name": "Belise Uwase",
+    "email": "gabelyz03@gmail.com",
+    "password": "$2b$12$Z3./BqcP9s8Hfh3MnpP6.Ok12Z/LvHCat1mUPRC9XMxRE3htI/ypq"
+  }
+]

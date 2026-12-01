@@ -1,0 +1,94 @@
+[
+  {
+    "id": "9cc32bfc-5943-4fff-a524-8f6f8e0a31e9",
+    "organizerId": "f93b6880-4026-43fc-9def-aef30ea07186",
+    "title": "Tech Conference 2025",
+    "description": "A conference about technology & innovation.",
+    "date": "2026-11-13",
+    "time": "12:30",
+    "location": "Montréal",
+    "maxAttendees": 55,
+    "createdAt": "2026-11-12T17:00:49.806Z",
+    "updatedAt": "2026-11-13T01:59:56.622Z"
+  },
+  {
+    "id": "16a73eb2-7f2e-4c9a-b5ea-0cdf491130da",
+    "organizerId": "f93b6880-4026-43fc-9def-aef30ea07186",
+    "title": "wedding",
+    "description": "ceremony",
+    "date": "2026-12-03",
+    "time": "11:30",
+    "location": "Laval",
+    "maxAttendees": 60,
+    "createdAt": "2026-11-13T04:22:18.187Z"
+  },
+  {
+    "id": "1cb3c7cc-1948-4ab7-83bd-972cc08147ee",
+    "organizerId": "f93b6880-4026-43fc-9def-aef30ea07186",
+    "title": "graduation",
+    "description": "ceremony",
+    "date": "2026-12-01",
+    "time": "08:35",
+    "location": "Montréal, QC, CAN",
+    "maxAttendees": 2,
+    "createdAt": "2026-11-15T01:35:56.437Z"
+  },
+  {
+    "id": "a01caa74-3a17-4231-95a9-a7724218a948",
+    "organizerId": "f93b6880-4026-43fc-9def-aef30ea07186",
+    "title": "hello",
+    "description": "hi",
+    "date": "2026-11-28",
+    "time": "11:31",
+    "location": "Montréal, QC",
+    "maxAttendees": 10,
+    "createdAt": "2026-11-18T04:31:46.859Z",
+    "updatedAt": "2026-11-22T19:57:19.964Z"
+  },
+  {
+    "id": "1a787111-afb0-4016-b808-96d3535ed14f",
+    "organizerId": "f93b6880-4026-43fc-9def-aef30ea07186",
+    "title": "test event",
+    "description": "new",
+    "date": "2026-11-27",
+    "time": "12:19",
+    "location": "Laval",
+    "maxAttendees": 2,
+    "createdAt": "2026-11-18T05:20:10.618Z",
+    "updatedAt": "2026-11-18T05:33:59.629Z"
+  },
+  {
+    "id": "a4e9a7a9-55ec-47a3-9693-fb7922501823",
+    "organizerId": "febd2dfa-614b-468c-922f-9a2b435444a4",
+    "title": "new",
+    "description": "recent",
+    "date": "2026-11-21",
+    "time": "07:27",
+    "location": "Montréal, QC",
+    "maxAttendees": 10,
+    "createdAt": "2026-11-21T00:29:35.742Z",
+    "updatedAt": "2026-11-22T17:17:27.487Z"
+  },
+  {
+    "id": "4b17d391-1413-4601-a2e0-3cb07532b661",
+    "organizerId": "5b1ef087-514b-47b4-9ec0-0531a8d41411",
+    "title": "Tech convention",
+    "description": "A tech convention to improve tech knowledge for students and elderly people",
+    "date": "2026-12-15",
+    "time": "13:30",
+    "location": "Concordia - H918",
+    "maxAttendees": 80,
+    "createdAt": "2026-11-24T01:23:50.148Z"
+  },
+  {
+    "id": "fa70a082-942c-4dff-ab61-e3cce8c0fd27",
+    "organizerId": "5b1ef087-514b-47b4-9ec0-0531a8d41411",
+    "title": "Birthday",
+    "description": "25th Birthday of my sister",
+    "date": "2026-12-01",
+    "time": "13:45",
+    "location": "Place des art",
+    "maxAttendees": 7,
+    "createdAt": "2026-11-24T18:46:12.994Z"
+  }
+]

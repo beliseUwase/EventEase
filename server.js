@@ -15,7 +15,7 @@ const eventRoutes = require("./routes/eventRoutes");
 const rsvpRoutes = require("./routes/rsvpRoutes");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 
 // Parse incoming data
@@ -56,6 +56,6 @@ app.get("/api/status", (req, res) => {
 });
 
 // Start server
-app.listen(PORT, () => {
-    console.log(`EventEase is running at http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`EventEase is running on port ${PORT}`);
 });
